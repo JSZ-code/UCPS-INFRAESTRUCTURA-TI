@@ -1,5 +1,7 @@
 # Clase 02 - Primeros comandos de Linux
 
+**Semana 01 — Actividad Linux (Módulo IV: Infraestructura de TI)**
+
 ## Identificación
 - Código de estudiante: UCPS_Mod04_2026_JSZ
 - Usuario de GitHub: JSZ-code
