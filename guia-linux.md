@@ -1,6 +1,6 @@
-# Clase 02 - Primeros comandos de Linux
+# Semana 01 - Linux
 
-**Semana 01 — Actividad Linux (Módulo IV: Infraestructura de TI)**
+**Primeros comandos de Linux | Clase 02 de la Semana 01 | Módulo IV: Infraestructura de TI**
 
 ## Identificación
 - Código de estudiante: UCPS_Mod04_2026_JSZ
