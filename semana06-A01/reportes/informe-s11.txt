@@ -1,0 +1,4 @@
+Empresa: Compucenter
+Orden: CC601
+Fecha: 2027-01-01 14:16:07
+Sistema: Linux
